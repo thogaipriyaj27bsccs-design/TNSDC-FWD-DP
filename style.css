@@ -1,263 +1,89 @@
-/* General Styles */
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
 
 body {
-
-background-color:#55eaffa1;
-
-margin: 0;
-
-font-family: Arial, sans-serif;
-
-scroll-behavior: smooth;
-
+    background-color: #0a0f1e;
+    color: #e0e0e0;
+    line-height: 1.6;
 }
 
 header {
-
-background: #333;
-
-color: orange;
-
-padding: 10px 20px;
-
+    background-color: #12172b;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.navbar {
-
-display: flex;
-
-justify-content: space-between;
-
-align-items: center;
-
-}
-.navbar {
-
-display: flex;
-
-justify-content: space-between;
-
-align-items: center;
-
+header h1 {
+    color: #00ffea;
 }
 
-.nav-links {
-
-list-style:none;
-
-display: flex;
-
+nav a {
+    color: #00ffea;
+    margin-left: 1rem;
+    text-decoration: none;
 }
 
-.nav-links li {
-
-margin: 0 10px;
-
+section {
+    padding: 2rem;
 }
 
-.nav-links a {
-
-color: orange;
-
-text-decoration: none;
-
-}
-.menu-toggle {
-
-display: none;
-
-font-size: 24px;
-
-cursor: pointer;
-
+.project-cards {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
 }
 
-/* Hero Section */
-
-.hero {
-
-background: linear-gradient(to right, #4facfe, #00f2fe);
-
-color: orange;
-
-text-align: center;
-
-padding: 60px 20px;
-
+.card {
+    background-color: #1f2636;
+    padding: 1rem;
+    border-radius: 8px;
+    flex: 1 1 250px;
+    transition: transform 0.3s;
 }
 
-.hero h1 span {
-
-color: yellow;
-
+.card:hover {
+    transform: translateY(-5px);
 }
-
-.btn {
-
-background: white;
-
-color: #333;
-
-padding: 10px 20px;
-
-text-decoration: none;
-
-margin-top: 20px;
-
-display: inline-block;
-
-border-radius: 5px;
-
-}
-/* About Section */
-.about {
- padding: 40px 20px; 
- text-align: center;
- }
-
-.about-content { 
- display: flex;
- flex-wrap: wrap; 
- justify-content: center;
-  align-items: center;
-  }
-
-.about-content img { 
- max-width: 150px;
-  border:2px solid #000000;
-  border-radius:20px;
-  margin: 20px;
- }
- 
- #mk{
-     margin :2px 100px;
- }
-
-/* Projects Section */
-
-.projects { 
-padding: 40px 20px; 
-background: #f4f4f4; 
-text-align: center;
-}
-
-.project-grid  { 
-display: grid;
- grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); 
-  gap: 20px;
-  }
-
-.project-card { 
-background: #95f5ffb4;
- padding: 20px; 
- border-radius: 10px;
-  transition: transform 0.3s;
-  }
-
-.project-card:hover { 
-transform: scale(1.05);
- }
-/* Contact Section */
-.contact { 
- padding: 40px 20px;
-  text-align: center;
-  }
 
 form {
-
- max-width: 400px; margin: auto;
- }
-
-input, textarea {  width: 100%;
- padding: 10px;
-  margin: 10px 0;
-  }
-
-button {
-
-background: #4facfe;
- color: white; 
- border: none; 
- padding: 10px;
-  width: 100%; 
-  cursor: pointer;
-  }
-
-button:hover { 
-background: #00c6ff;
- }
- /* Contact Section */
- .contact { padding: 40px 20px; 
- text-align: center;
- }
-
-form {
-
- max-width: 400px; margin: auto;
- }
-
-input, textarea { 
- width: 100%; 
- padding: 10px; 
- margin: 10px 0;
- }
-
-button {
-
-background: #4facfe; 
-color: white; 
-border: none; 
-padding: 10px; 
-width: 100%; 
-cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
 }
 
-button:hover { 
-background: #00c6ff;
- }
-/* Footer */
+input, textarea {
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #1f2636;
+    color: #e0e0e0;
+}
+
+button {
+    background-color: #00ffea;
+    color: #0a0f1e;
+    border: none;
+    padding: 0.75rem;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #00ddb8;
+}
 
 footer {
-
-background: #333;
-
-color: white;
-
-padding: 10px;
-
-text-align: center;
-
+    text-align: center;
+    padding: 1rem;
+    background-color: #12172b;
+    margin-top: 2rem;
 }
 
-/* Responsive Navbar */
-
-@media screen and (max-width: 768px) {
-
-.nav-links {
-
-display: none;
-
-flex-direction: column;
-
-background: #333;
-
-position: absolute;
-
- top: 60px; 
- 
- right: 0;
-
-width: 200px;
-}
-
-.nav-links.show {
-
-display: flex;
-}
-
-.menu-toggle {
-
-display: block;
-
-}
-}
